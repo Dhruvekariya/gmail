@@ -1,0 +1,15 @@
+{
+  "accounts": {
+    "personal": {
+      "email": "your-personal@gmail.com",
+      "credentials_file": "json/client_secret_XXXXX.apps.googleusercontent.com.json",
+      "token_file": "json/token_personal.json"
+    },
+    "work": {
+      "email": "work@company.com",
+      "credentials_file": "json/client_secret_work.json",
+      "token_file": "json/token_work.json"
+    }
+  },
+  "default_account": "personal"
+}

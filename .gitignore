@@ -1,0 +1,35 @@
+# OAuth tokens and credentials
+*.json
+cred.txt
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*.html
+*.txt
+!requirements.txt
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Test outputs and downloaded emails
+tests/test_downloads/
+attachments/
+downloads/
+*_emails/
+
+# Personal documentation
+PROJECT_SUMMARY.md
